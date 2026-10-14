@@ -464,7 +464,7 @@ export default function Portfolio({ onHero, onProject }) {
                     rel="noopener noreferrer"
                     className="wings-accent-text"
                   >
-                    33k followers
+                    30k followers
                   </a>{" "}
                   and <span className="accent-text">1.4k+ daily users</span>. I
                   love working on user-facing products that blend{" "}
@@ -656,7 +656,7 @@ export default function Portfolio({ onHero, onProject }) {
                     </div>
 
                     <div className="card-stats">
-                      33k Instagram followers, 1.2k MAU
+                      30k Instagram followers, 1.2k MAU
                     </div>
 
                     <div className="card-footer">
@@ -980,7 +980,7 @@ export default function Portfolio({ onHero, onProject }) {
                   <div className="timeline-title">
                     Solo Developer/Founder –{" "}
                     <span className="timeline-highlight">
-                      Peak 33k on Instagram (@wings.sw), 20k MAU, 1k+ DAU
+                      Peak 30k on Instagram (@wings.sw), 20k MAU, 1.4k+ DAU
                     </span>
                   </div>
                   <div className="timeline-inst">WINGS</div>
