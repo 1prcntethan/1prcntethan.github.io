@@ -566,7 +566,14 @@
 .skill-column-top {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
+  align-items: baseline;
   gap: 20px;
+}
+
+.skill-column-top .skill-title,
+.skill-column-top > div:not(.skill-title):not(.skill-project-ex) {
+  line-height: 1;
 }
 
 .skill-projects-tech {
@@ -593,11 +600,28 @@
 }
 
 .skill-project-ex {
-  font-size: 22px;
+  font-size: 17px;
+  line-height: 1;
   color: #6adfb8;
   font-family: Raleway;
   @media (max-width: 1500px) {
     font-size: 14px;
+  }
+  @media (max-width: 1300px) {
+    font-size: 12px;
+  }
+}
+
+.skill-column-top > div:not(.skill-title):not(.skill-project-ex) {
+  font-family: Raleway;
+  font-size: 22px;
+  line-height: 1.25;
+  color: #b1c2bc;
+  @media (max-width: 1500px) {
+    font-size: 20px;
+  }
+  @media (max-width: 1300px) {
+    font-size: 18px;
   }
 }
 
@@ -644,7 +668,9 @@
   /* font-weight: 400; */
   font-family: Raleway;
   font-size: 22px;
+  line-height: 1.25;
   color: #b1c2bc;
+  transform-origin: left bottom;
 
   transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
 

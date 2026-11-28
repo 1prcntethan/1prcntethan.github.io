@@ -471,6 +471,17 @@ export default function Portfolio({ onHero, onProject }) {
                   <span className="accent-text">technical expertise</span> and{" "}
                   <span className="accent-text">intuitive design</span>.
                 </div>
+
+                <div>
+                  This summer, I'll be joining{" "}
+                  <span className="accent-text">Amazon</span> as an{" "}
+                  <span className="accent-text">SDE Intern</span> in the{" "}
+                  <span className="accent-text">
+                    AWS Hardware Engineering Services Team
+                  </span>
+                  . I'm excited to learn more about building reliable, scalable
+                  systems in a real production environment.
+                </div>
               </motion.div>
               <motion.div
                 className="intro-title fade-left"
@@ -559,7 +570,7 @@ export default function Portfolio({ onHero, onProject }) {
               </motion.div>
             </motion.div>
           </motion.section>
-                              {/* <img src="wingsstats.jpg" className="wings-stats"></img> */}
+          {/* <img src="wingsstats.jpg" className="wings-stats"></img> */}
 
           <motion.section className="project-section" id="projects">
             <motion.div className="sixty-div">
@@ -976,6 +987,17 @@ export default function Portfolio({ onHero, onProject }) {
                   </div>
                 </div>
                 <div className="timeline-item">
+                  <div className="timeline-date">Summer 2027 · Incoming</div>
+                  <div className="timeline-title">Software Development Engineer Intern</div>
+                  <div className="timeline-inst">
+                    Amazon · AWS Hardware Engineering Services Team
+                  </div>
+                  <div className="timeline-desc">
+                    Incoming software development internship building reliable,
+                    scalable systems in a production AWS environment.
+                  </div>
+                </div>
+                <div className="timeline-item">
                   <div className="timeline-date">June 2024 - Present</div>
                   <div className="timeline-title">
                     Solo Developer/Founder –{" "}
@@ -1005,26 +1027,17 @@ export default function Portfolio({ onHero, onProject }) {
                   </div>
                 </div>
                 <div className="timeline-item">
-                  <div className="timeline-date"> Jun. 2025 - Mar. 2026</div>
-                  <div className="timeline-title">Running Start Student</div>
-                  <div className="timeline-inst">
-                    Clark College, Bellevue College
-                  </div>
-                  <div className="timeline-desc">
-                    Relevant Coursework: Intro to C, Linear Algebra, CS211
-                    Programming Fundamentals II, Intro to Python
-                    <br />
-                    GPA: 4.00
-                  </div>
-                </div>
-                <div className="timeline-item">
                   <div className="timeline-date">Sep. 2022 - Jun. 2026</div>
-                  <div className="timeline-title">High School Student</div>
-                  <div className="timeline-inst">Mountain View High School</div>
+                  <div className="timeline-title">
+                    Running Start + High School Student
+                  </div>
+                  <div className="timeline-inst">
+                    Mountain View High School · Clark College, Bellevue College
+                  </div>
                   <div className="timeline-desc">
-                    Relevant Coursework: AP Computer Science Principles, AP
-                    Computer Science A, AP Calculus AB/BC, Multi-variable
-                    Calculus
+                    Relevant Coursework: AP Computer Science A, CS211
+                    Programming Fundamentals II, Linear Algebra, Multi-variable
+                    Calculus, Intro to C
                     <br />
                     GPA: 4.00
                   </div>
@@ -1040,7 +1053,7 @@ export default function Portfolio({ onHero, onProject }) {
 
               <div className="internship-badge">
                 <span className="badge-dot"></span>
-                LOOKING FOR SUMMER 2027 SWE INTERNSHIPS
+                LOOKING FOR FALL 2027 SWE INTERNSHIPS
               </div>
 
               <motion.div className="contact-detail">

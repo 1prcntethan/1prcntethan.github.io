@@ -46,7 +46,7 @@ export default function IconRow() {
       </a>
 
       <a
-        href="/EthanTayResume10-14.pdf"
+        href="/EthanTayResume11-27.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="resume-link"
